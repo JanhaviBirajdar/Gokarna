@@ -54,9 +54,9 @@ export const BRAND_CONFIG: BrandConfig = {
   logoSrc: null,
   logoLightSrc: null,
   heroMedia: {
-    videoMp4: '/media/hero-drone.mp4',
+    videoMp4: '/videos/gokarna-hero.mp4',
     videoWebm: null,
-    posterImage: '/media/hero-poster.jpg',
+    posterImage: '/images/gokarna-poster.webp',
   },
   contact: {
     phoneDisplay: null,
